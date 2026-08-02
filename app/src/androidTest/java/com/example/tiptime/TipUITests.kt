@@ -19,10 +19,10 @@ class TipUITests {
         }
 
         // Menyimulasikan input angka 10
-        composeTestRule.onNodeWithText("Bill Amount").performTextInput("10")
+        composeTestRule.onNodeWithText("Jumlah Tagihan").performTextInput("10")
 
         // Memastikan teks hasil sesuai format mata uang perangkat
         val expectedTip = NumberFormat.getCurrencyInstance().format(1.5)
-        composeTestRule.onNodeWithText("Tip Amount: $expectedTip").assertExists()
+        composeTestRule.onNodeWithText("Jumlah Tip: $expectedTip").assertExists()
     }
 }
