@@ -5,6 +5,9 @@
 # archive files
 *.zip
 
+# local screenshots
+screenshot.png
+
 # Mac files
 .DS_Store
 
